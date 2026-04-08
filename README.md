@@ -6,7 +6,7 @@
 
 <p align="center">
 	<b>
-	Security Kit is a lightweight framework that helps to achieve a security layer
+	Security Kit 是一个轻量级框架，有助于实现安全层
 	</b>
 </p>
 
@@ -23,7 +23,7 @@ To run the example project, run `pod try SecurityKit`
 
 ## Features
 
-- [x] JailBroken Device Detection
+- [x] 越狱设备检测
 - [x] Security Background Layer
 - [x] Detect Reverse Engineering Tools Executed.
 - [x] Check Device is a Simulator or a Real Device.
